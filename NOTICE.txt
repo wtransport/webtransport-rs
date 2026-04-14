@@ -1,0 +1,4 @@
+WebTransport-RS
+Copyright 2025-2026 The WTransport Authors
+
+This product includes software developed by The WTransport Authors.

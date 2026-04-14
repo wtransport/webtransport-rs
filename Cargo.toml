@@ -1,0 +1,16 @@
+[package]
+name = "webtransport-rs"
+version = "0.0.1"
+description = "An async-native WebTransport stack for Rust."
+edition = "2024"
+rust-version = "1.93.0"
+authors = ["The WTransport Authors <admin@wtransport.org>"]
+license = "Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/wtransport/webtransport-rs"
+homepage = "https://wtransport.org"
+documentation = "https://docs.rs/webtransport-rs"
+keywords = ["async", "http3", "networking", "quic", "webtransport"]
+categories = ["asynchronous", "network-programming", "web-programming"]
+include = ["/src", "/LICENSE", "/NOTICE", "/README.md", "/docs/assets"]
+publish = true
